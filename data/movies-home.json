@@ -1,12 +1,28 @@
 {
   "hero": [
     {
+      "id": "42588704-christmas-at-the-kringles-2026",
+      "kind": "movie",
+      "title": "Christmas at the Kringles",
+      "year": 2026,
+      "poster": "https://lookmovie2.to/images/p/w500/8939f68c6acbd84542ecb71df22022f2.webp",
+      "backdrop": "https://lookmovie2.to/images/b/w1280/509fce86d44a2b778e39de3326b1f0cc.webp"
+    },
+    {
       "id": "32432428-violent-night-2-2026",
       "kind": "movie",
       "title": "Violent Night 2",
       "year": 2026,
       "poster": "https://lookmovie2.to/images/p/w500/68764d11064a7e6ac02ebf6d49694a9b.webp",
       "backdrop": "https://lookmovie2.to/images/b/w1280/965daa0950ab4748b521c425cd2ad9c1.webp"
+    },
+    {
+      "id": "48503221-diary-of-a-wimpy-kid-christmas-the-getaway-2026",
+      "kind": "movie",
+      "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "year": 2026,
+      "poster": "https://lookmovie2.to/images/p/w500/5937e0665cc905f772217e508bc27e0b.webp",
+      "backdrop": "https://lookmovie2.to/images/b/w1280/79819cf3458b764ba9b9d027f84ed8f5.webp"
     },
     {
       "id": "35511966-la-bola-negra-2026",
@@ -17,12 +33,12 @@
       "backdrop": "https://lookmovie2.to/images/b/w1280/8634fa399301dd037c602850cd10b65a.webp"
     },
     {
-      "id": "42588704-christmas-at-the-kringles-2026",
+      "id": "39219651-the-12-dates-of-christmas-2026",
       "kind": "movie",
-      "title": "Christmas at the Kringles",
+      "title": "The 12 Dates of Christmas",
       "year": 2026,
-      "poster": "https://lookmovie2.to/images/p/w500/8939f68c6acbd84542ecb71df22022f2.webp",
-      "backdrop": "https://lookmovie2.to/images/b/w1280/509fce86d44a2b778e39de3326b1f0cc.webp"
+      "poster": "https://lookmovie2.to/images/p/w500/4363c9d642e191a97c940fa544aee8da.webp",
+      "backdrop": "https://lookmovie2.to/images/b/w1280/fcef64f981940b03c461d6cd5dbc03d7.webp"
     },
     {
       "id": "34691287-in-a-holidaze-2026",
@@ -47,28 +63,36 @@
       "year": 2026,
       "poster": "https://lookmovie2.to/images/p/w500/0be0ce2c18f7974df3ec749a6d067e3e.webp",
       "backdrop": "https://lookmovie2.to/images/b/w1280/96230891172adb3e33c04ee466c75b04.webp"
-    },
-    {
-      "id": "34382912-the-gallerist-2026",
-      "kind": "movie",
-      "title": "The Gallerist",
-      "year": 2026,
-      "poster": "https://lookmovie2.to/images/p/w500/4e1758c6e931b3f9a47c8e6aac230371.webp",
-      "backdrop": "https://lookmovie2.to/images/b/w1280/38e0baa324b89ff9157203e6690fa71d.webp"
-    },
-    {
-      "id": "28535715-whalefall-2026",
-      "kind": "movie",
-      "title": "Whalefall",
-      "year": 2026,
-      "poster": "https://lookmovie2.to/images/p/w500/2ac61908c90b3bd10a1e3dac6630a60a.webp",
-      "backdrop": "https://lookmovie2.to/images/b/w1280/11526b1d9bb0ff596bd947786bf4f07d.webp"
     }
   ],
   "rows": [
     {
       "title": "Trending Now",
       "items": [
+        {
+          "id": "34382912-the-gallerist-2026",
+          "kind": "movie",
+          "title": "The Gallerist",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/4e1758c6e931b3f9a47c8e6aac230371.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/38e0baa324b89ff9157203e6690fa71d.webp"
+        },
+        {
+          "id": "29356163-paw-patrol-the-dino-movie-2026",
+          "kind": "movie",
+          "title": "PAW Patrol: The Dino Movie",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/4740023dd042bb44c5f550bb66247a31.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/1e6421a7a9e703f04d2b4332d79f490a.webp"
+        },
+        {
+          "id": "28535715-whalefall-2026",
+          "kind": "movie",
+          "title": "Whalefall",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/2ac61908c90b3bd10a1e3dac6630a60a.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/11526b1d9bb0ff596bd947786bf4f07d.webp"
+        },
         {
           "id": "32213169-way-of-the-warrior-kid-2026",
           "kind": "movie",
@@ -134,6 +158,14 @@
           "backdrop": "https://lookmovie2.to/images/b/w1280/a99afd6d82048db9a97efaf4bdda65e4.webp"
         },
         {
+          "id": "34384661-godzilla-minus-zero-2026",
+          "kind": "movie",
+          "title": "Godzilla Minus Zero",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/228308c8bc37bfca17ee6e31a9da59c6.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/6952f3080d2878dc13a4efec36d936ae.webp"
+        },
+        {
           "id": "38077943-hexed-2026",
           "kind": "movie",
           "title": "Hexed",
@@ -196,38 +228,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w500/9ea5a5b127bde41447a9b88cc9722acc.webp",
           "backdrop": "https://lookmovie2.to/images/b/w1280/83641c394cbe8d13782664bcbe11be6f.webp"
-        },
-        {
-          "id": "39316936-clashing-through-the-snow-2026",
-          "kind": "movie",
-          "title": "Clashing Through the Snow",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/f38841c49c890455c207b96850c38d73.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/0da2152e8da597a1a31dc24af231cd1b.webp"
-        },
-        {
-          "id": "37510326-the-social-reckoning-2026",
-          "kind": "movie",
-          "title": "The Social Reckoning",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/d5373b828e579e2246cf765e418ddfba.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/e26b2be039c6f8fd44078441dd583583.webp"
-        },
-        {
-          "id": "24818230-madden-2026",
-          "kind": "movie",
-          "title": "Madden",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/f86c72ab659846d3ab56b18080527c18.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/29c2099522d815abd860c895b8ae7617.webp"
-        },
-        {
-          "id": "33764258-the-odyssey-2026",
-          "kind": "movie",
-          "title": "The Odyssey",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/f4ccf1c3055bb79cd1b397c182b20a69.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/4e5fd7c1b53b717d75781d519ce71d41.webp"
         }
       ]
     },
@@ -235,170 +235,282 @@
       "title": "New Movies",
       "items": [
         {
-          "id": "0384712-quiet-flows-the-don-2006",
+          "id": "0250223-asterix-obelix-mission-cleopatra-2002",
           "kind": "movie",
-          "title": "Quiet Flows The Don",
+          "title": "Asterix & Obelix: Mission Cleopatra",
+          "year": 2002,
+          "poster": "https://lookmovie2.to/images/p/w400/23ba3b7a961ed2ce8b4f108a38a6f5e0.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/23ba3b7a961ed2ce8b4f108a38a6f5e0.webp"
+        },
+        {
+          "id": "34382912-the-gallerist-2026",
+          "kind": "movie",
+          "title": "The Gallerist",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/6fee41189e84e2ae53a586cfb6a935a0.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/6fee41189e84e2ae53a586cfb6a935a0.webp"
+        },
+        {
+          "id": "0219653-dracula-2000-2000",
+          "kind": "movie",
+          "title": "Dracula 2000",
+          "year": 2000,
+          "poster": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp"
+        },
+        {
+          "id": "36415529-behemoth-2026",
+          "kind": "movie",
+          "title": "Behemoth!",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/86bdc7285a063bd2ea6a1c8ab1387c9f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/86bdc7285a063bd2ea6a1c8ab1387c9f.webp"
+        },
+        {
+          "id": "42588704-christmas-at-the-kringles-2026",
+          "kind": "movie",
+          "title": "Christmas at the Kringles",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
+        },
+        {
+          "id": "21220878-black-gold-2024",
+          "kind": "movie",
+          "title": "Black Gold",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/b6f20200f26ee7261cd0a91a90beb403.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/b6f20200f26ee7261cd0a91a90beb403.webp"
+        },
+        {
+          "id": "1226229-get-him-to-the-greek-2010",
+          "kind": "movie",
+          "title": "Get Him to the Greek",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/cd9a97dfb88b68dc811c6c8cefff589e.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/cd9a97dfb88b68dc811c6c8cefff589e.webp"
+        },
+        {
+          "id": "0200245-christmas-vacation-2000-1999",
+          "kind": "movie",
+          "title": "Christmas Vacation 2000",
+          "year": 1999,
+          "poster": "https://lookmovie2.to/images/p/w400/a43ca08d2a543f77299a8debab1dedce.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/a43ca08d2a543f77299a8debab1dedce.webp"
+        },
+        {
+          "id": "2392326-le-week-end-2013",
+          "kind": "movie",
+          "title": "Le Week-End",
+          "year": 2013,
+          "poster": "https://lookmovie2.to/images/p/w400/92100ed0bc96f1754331b4b21102adb7.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/92100ed0bc96f1754331b4b21102adb7.webp"
+        },
+        {
+          "id": "0874306-natale-a-new-york-2006",
+          "kind": "movie",
+          "title": "Natale a New York",
           "year": 2006,
-          "poster": "https://lookmovie2.to/images/p/w400/5400c4fcfe4109b84017869adc3f651c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/5400c4fcfe4109b84017869adc3f651c.webp"
+          "poster": "https://lookmovie2.to/images/p/w400/bfbcc33dde705ae6ab47c80e3da42192.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/bfbcc33dde705ae6ab47c80e3da42192.webp"
         },
         {
-          "id": "50819963-who-killed-the-bankers-widowij-2026",
+          "id": "1056437-the-sky-crawlers-2008",
           "kind": "movie",
-          "title": "Who Killed the Banker's Widow?",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/ad64fcc897c10a2c07103d90645b8b09.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/ad64fcc897c10a2c07103d90645b8b09.webp"
+          "title": "The Sky Crawlers",
+          "year": 2008,
+          "poster": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp"
         },
         {
-          "id": "43682722-14th-2026",
+          "id": "0368667-interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem-2003",
           "kind": "movie",
-          "title": "14TH",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/4928477d522a358c758dea251f8c9b1b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/4928477d522a358c758dea251f8c9b1b.webp"
+          "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+          "year": 2003,
+          "poster": "https://lookmovie2.to/images/p/w400/177dc1679d40bfda42b011377372d40f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/177dc1679d40bfda42b011377372d40f.webp"
         },
         {
-          "id": "12427724-orca-2020",
+          "id": "1065329-natale-in-crociera-2007",
           "kind": "movie",
-          "title": "Orca",
-          "year": 2020,
-          "poster": "https://lookmovie2.to/images/p/w400/499a04f43903a91b80d6689714245515.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/499a04f43903a91b80d6689714245515.webp"
+          "title": "Natale in crociera",
+          "year": 2007,
+          "poster": "https://lookmovie2.to/images/p/w400/56c3bc299ea81931cc4606fdc382ade9.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/56c3bc299ea81931cc4606fdc382ade9.webp"
         },
         {
-          "id": "21846706-all-that-sex-2023",
+          "id": "1612750-a-natale-mi-sposo-2010",
           "kind": "movie",
-          "title": "All That Sex",
-          "year": 2023,
-          "poster": "https://lookmovie2.to/images/p/w400/e9ed49dbffd9b23da8e8656ce0198c22.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/e9ed49dbffd9b23da8e8656ce0198c22.webp"
+          "title": "A Natale mi sposo",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/25c5ec5640b227e4931f4dba2c90b511.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/25c5ec5640b227e4931f4dba2c90b511.webp"
         },
         {
-          "id": "38120423-super-nature-2026",
+          "id": "1216487-the-girl-who-played-with-fire-2009",
           "kind": "movie",
-          "title": "Super Nature",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/3e9e9db9c165cca821f54de366901a86.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/3e9e9db9c165cca821f54de366901a86.webp"
+          "title": "The Girl Who Played with Fire",
+          "year": 2009,
+          "poster": "https://lookmovie2.to/images/p/w400/57d2a9ec044a42265fb87f37a6f2cbcb.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/57d2a9ec044a42265fb87f37a6f2cbcb.webp"
         },
         {
-          "id": "44127243-the-christmas-ornament-library-2026",
+          "id": "4397342-cities-of-last-things-2018",
           "kind": "movie",
-          "title": "The Christmas Ornament Library",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/ec91c2a109bf2e0e774c5086d18ba344.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/ec91c2a109bf2e0e774c5086d18ba344.webp"
-        },
-        {
-          "id": "10431500-miracle-in-cell-no-7-2019",
-          "kind": "movie",
-          "title": "Miracle in Cell No. 7",
-          "year": 2019,
-          "poster": "https://lookmovie2.to/images/p/w400/cad77cbb6ed756db4bf119b7fd87c8e1.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/cad77cbb6ed756db4bf119b7fd87c8e1.webp"
-        },
-        {
-          "id": "0044429-the-blazing-sun-1954",
-          "kind": "movie",
-          "title": "The Blazing Sun",
-          "year": 1954,
-          "poster": "https://lookmovie2.to/images/p/w400/3da55fb18c0ef66240159750021ab72c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/3da55fb18c0ef66240159750021ab72c.webp"
-        },
-        {
-          "id": "35111865-dog-day-evening-2026",
-          "kind": "movie",
-          "title": "Dog Day Evening",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/e34952933a5de890534396849f985062.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/e34952933a5de890534396849f985062.webp"
-        },
-        {
-          "id": "37547209-healing-andy-2025",
-          "kind": "movie",
-          "title": "Healing Andy",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/69025a1a48ac2eebae9d95ca8070992a.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/69025a1a48ac2eebae9d95ca8070992a.webp"
-        },
-        {
-          "id": "6190456-x-the-exploited-2018",
-          "kind": "movie",
-          "title": "X - The eXploited",
+          "title": "Cities of Last Things",
           "year": 2018,
-          "poster": "https://lookmovie2.to/images/p/w400/244a5e91d028cbdf161cabdec6ffff46.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/244a5e91d028cbdf161cabdec6ffff46.webp"
+          "poster": "https://lookmovie2.to/images/p/w400/55767bdf3f4c5dbd28bf42c074be6efc.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/55767bdf3f4c5dbd28bf42c074be6efc.webp"
         },
         {
-          "id": "42029017-the-screams-of-the-butterfly-0",
+          "id": "0963966-the-sorcerers-apprentice-2010",
           "kind": "movie",
-          "title": "The Screams of the Butterfly",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/80fec7db29300f74612b0ac0e9652a19.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/80fec7db29300f74612b0ac0e9652a19.webp"
+          "title": "The Sorcerer's Apprentice",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/02f6182e37ba606d065dd7d06f10bddb.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/02f6182e37ba606d065dd7d06f10bddb.webp"
         },
         {
-          "id": "35145277-the-world-according-to-kaleb-on-tour-2024",
+          "id": "1597522-asterix-obelix-god-save-britannia-2012",
           "kind": "movie",
-          "title": "The World According to Kaleb - On Tour",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/0de15c2d73c62fe1251889bd1ad242ba.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/0de15c2d73c62fe1251889bd1ad242ba.webp"
+          "title": "Asterix & Obelix: God Save Britannia",
+          "year": 2012,
+          "poster": "https://lookmovie2.to/images/p/w400/56052386ccafdc47bad918cd96498d3f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/56052386ccafdc47bad918cd96498d3f.webp"
         },
         {
-          "id": "32432428-violent-night-2-2026",
+          "id": "0872230-my-soul-to-take-2010",
           "kind": "movie",
-          "title": "Violent Night 2",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/68764d11064a7e6ac02ebf6d49694a9b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/68764d11064a7e6ac02ebf6d49694a9b.webp"
+          "title": "My Soul to Take",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/95ca69bd716e58144002da4579c5420a.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/95ca69bd716e58144002da4579c5420a.webp"
         },
         {
-          "id": "30127679-where-darkness-dwells-2025",
+          "id": "4460786-ak-olsun-2015",
           "kind": "movie",
-          "title": "Where Darkness Dwells",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/a8f06f2434f857f5aaa0a61a4658c511.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/a8f06f2434f857f5aaa0a61a4658c511.webp"
-        },
-        {
-          "id": "2049403-beetlejuice-beetlejuice-2024",
-          "kind": "movie",
-          "title": "Beetlejuice Beetlejuice",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/7c3cf0ab01e9906a0cf04685a80e3ef3.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7c3cf0ab01e9906a0cf04685a80e3ef3.webp"
-        },
-        {
-          "id": "0041249-the-sky-is-red-1950",
-          "kind": "movie",
-          "title": "The Sky Is Red",
-          "year": 1950,
-          "poster": "https://lookmovie2.to/images/p/w400/1694394b4f3d252f1ceaccf113a16ca3.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/1694394b4f3d252f1ceaccf113a16ca3.webp"
-        },
-        {
-          "id": "33100234-venus-die-trap-2025",
-          "kind": "movie",
-          "title": "Venus DIE-Trap",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/967659145e6b8c32107fce3044165752.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/967659145e6b8c32107fce3044165752.webp"
-        },
-        {
-          "id": "44810179-breaking-spencer-matthews-2026",
-          "kind": "movie",
-          "title": "Breaking Spencer Matthews",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/7abff92d03149abc43b117e0e3db5d2b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7abff92d03149abc43b117e0e3db5d2b.webp"
+          "title": "Aşk Olsun",
+          "year": 2015,
+          "poster": "https://lookmovie2.to/images/p/w400/15d70e6870166bcd3ac4dc2b01a74ede.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/15d70e6870166bcd3ac4dc2b01a74ede.webp"
         }
       ]
     },
     {
       "title": "New TV Shows",
       "items": [
+        {
+          "id": "41293320-sorry-about-my-little-brothers-2026",
+          "kind": "show",
+          "title": "Season 1, Episode 22",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/895f7eef23f57a2a3a244b00d8c52dad.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/895f7eef23f57a2a3a244b00d8c52dad.webp"
+        },
+        {
+          "id": "38939893-a-tale-of-the-secret-saint-2026",
+          "kind": "show",
+          "title": "Season 1, Episode 10",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/20103bfe7040c7e1dfabfe5a9f75087a.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/20103bfe7040c7e1dfabfe5a9f75087a.webp"
+        },
+        {
+          "id": "0056758-general-hospital-1963",
+          "kind": "show",
+          "title": "Season 64, Episode 62",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/778d90e51095b6a059d3124e84ba86e0.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/778d90e51095b6a059d3124e84ba86e0.webp"
+        },
+        {
+          "id": "28756872-all-the-love-our-hearts-carry-2026",
+          "kind": "show",
+          "title": "Season 1, Episode 1",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/6162cc7a25562e2bf9307b47f2a1f8c6.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/6162cc7a25562e2bf9307b47f2a1f8c6.webp"
+        },
+        {
+          "id": "6151526-the-rainmaker-2025",
+          "kind": "show",
+          "title": "Season 2, Episode 8",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/53b0350438abb597b7c01323bccbb2df.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/53b0350438abb597b7c01323bccbb2df.webp"
+        },
+        {
+          "id": "33745056-its-florida-man-2024",
+          "kind": "show",
+          "title": "Season 3, Episode 1",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/3a3bcaab21ffaaa4b5da312718621d23.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/3a3bcaab21ffaaa4b5da312718621d23.webp"
+        },
+        {
+          "id": "0924651-the-graham-norton-show-2007",
+          "kind": "show",
+          "title": "Season 34, Episode 11",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/f310cfd2b51c7c0d3fad81b3574ff507.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/f310cfd2b51c7c0d3fad81b3574ff507.webp"
+        },
+        {
+          "id": "3330720-the-last-leg-2013",
+          "kind": "show",
+          "title": "Season 35, Episode 8",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/86452b77caf8d47156ab048b52bab216.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/86452b77caf8d47156ab048b52bab216.webp"
+        },
+        {
+          "id": "0069658-the-young-and-the-restless-1973",
+          "kind": "show",
+          "title": "Season 54, Episode 40",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/bd582f99ad2f9abfe8d74067beb541c5.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/bd582f99ad2f9abfe8d74067beb541c5.webp"
+        },
+        {
+          "id": "32125269-beyond-the-gates-2025",
+          "kind": "show",
+          "title": "Season 2, Episode 223",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/4544cd21fa054d5a9dc78a12356ce36e.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/4544cd21fa054d5a9dc78a12356ce36e.webp"
+        },
+        {
+          "id": "0092325-the-bold-and-the-beautiful-1987",
+          "kind": "show",
+          "title": "Season 40, Episode 62",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/b936e291bf3e2fb3e2ea9d97f74836b4.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/b936e291bf3e2fb3e2ea9d97f74836b4.webp"
+        },
+        {
+          "id": "32840498-good-partner-2024",
+          "kind": "show",
+          "title": "Season 2, Episode 5",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/a2181588cf47dceed684914b293fa2d6.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/a2181588cf47dceed684914b293fa2d6.webp"
+        },
+        {
+          "id": "0439401-strictly-come-dancing-it-takes-two-2004",
+          "kind": "show",
+          "title": "Season 24, Episode 50",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/a36708caff4cd533cd75817540d36161.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/a36708caff4cd533cd75817540d36161.webp"
+        },
+        {
+          "id": "7316998-richard-osmans-house-of-games-2017",
+          "kind": "show",
+          "title": "Season 10, Episode 50",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/d648704224d6392ce299d6247baad791.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/d648704224d6392ce299d6247baad791.webp"
+        },
         {
           "id": "51383874-love-is-blind-south-africa-2026",
           "kind": "show",
@@ -438,68 +550,76 @@
           "year": null,
           "poster": "https://lookmovie2.to/images/p/w300/fe1f1e39a72c3780ab32b755a8d7268f.webp",
           "backdrop": "https://lookmovie2.to/images/p/w300/fe1f1e39a72c3780ab32b755a8d7268f.webp"
-        },
-        {
-          "id": "0287196-big-brother-2001",
-          "kind": "show",
-          "title": "Season 17, Episode 35",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/110457c80b107f21b48337ec15e3b9b5.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/110457c80b107f21b48337ec15e3b9b5.webp"
-        },
-        {
-          "id": "41054228-devils-crest-2026",
-          "kind": "show",
-          "title": "Season 1, Episode 6",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/01ae9a5ec48d352cdd122aac458842e4.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/01ae9a5ec48d352cdd122aac458842e4.webp"
-        },
-        {
-          "id": "0068069-emmerdale-1972",
-          "kind": "show",
-          "title": "Season 55, Episode 224",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/18b480eb847f78d857c194ca9affa5c0.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/18b480eb847f78d857c194ca9affa5c0.webp"
-        },
-        {
-          "id": "0053494-coronation-street-1960",
-          "kind": "show",
-          "title": "Season 67, Episode 224",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/beeea3ada7a293794c364c4c725d8710.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/beeea3ada7a293794c364c4c725d8710.webp"
-        },
-        {
-          "id": "38961437-silent-night-2026",
-          "kind": "show",
-          "title": "Season 1, Episode 4",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/9accdde3d549290c11aa423fc08143a9.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/9accdde3d549290c11aa423fc08143a9.webp"
-        },
-        {
-          "id": "12324366-percy-jackson-and-the-olympians-2023",
-          "kind": "show",
-          "title": "Season 3, Episode 6",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/780b87b78f1dc3a620d07cd529cf20f4.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/780b87b78f1dc3a620d07cd529cf20f4.webp"
-        },
-        {
-          "id": "9817298-selling-sunset-2019",
-          "kind": "show",
-          "title": "Season 10, Episode 5",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/5cad576d4198dea797e8fe38cc85f40e.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/5cad576d4198dea797e8fe38cc85f40e.webp"
         }
       ]
     },
     {
       "title": "Action",
       "items": [
+        {
+          "id": "0219653-dracula-2000-2000",
+          "kind": "movie",
+          "title": "Dracula 2000",
+          "year": 2000,
+          "poster": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp"
+        },
+        {
+          "id": "42588704-christmas-at-the-kringles-2026",
+          "kind": "movie",
+          "title": "Christmas at the Kringles",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
+        },
+        {
+          "id": "1056437-the-sky-crawlers-2008",
+          "kind": "movie",
+          "title": "The Sky Crawlers",
+          "year": 2008,
+          "poster": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp"
+        },
+        {
+          "id": "1216487-the-girl-who-played-with-fire-2009",
+          "kind": "movie",
+          "title": "The Girl Who Played with Fire",
+          "year": 2009,
+          "poster": "https://lookmovie2.to/images/p/w400/57d2a9ec044a42265fb87f37a6f2cbcb.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/57d2a9ec044a42265fb87f37a6f2cbcb.webp"
+        },
+        {
+          "id": "0963966-the-sorcerers-apprentice-2010",
+          "kind": "movie",
+          "title": "The Sorcerer's Apprentice",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/02f6182e37ba606d065dd7d06f10bddb.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/02f6182e37ba606d065dd7d06f10bddb.webp"
+        },
+        {
+          "id": "7095654-believer-2018",
+          "kind": "movie",
+          "title": "Believer",
+          "year": 2018,
+          "poster": "https://lookmovie2.to/images/p/w400/70e99cc99965ad76ba9a4fd36e7a9e43.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/70e99cc99965ad76ba9a4fd36e7a9e43.webp"
+        },
+        {
+          "id": "9362930-blue-beetle-2023",
+          "kind": "movie",
+          "title": "Blue Beetle",
+          "year": 2023,
+          "poster": "https://lookmovie2.to/images/p/w400/f6e5365d1eabd7e01539859da2613cbc.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/f6e5365d1eabd7e01539859da2613cbc.webp"
+        },
+        {
+          "id": "7972178-70-big-ones-2019",
+          "kind": "movie",
+          "title": "70 Big Ones",
+          "year": 2019,
+          "poster": "https://lookmovie2.to/images/p/w400/6c904f17106751ffa8634c40ae662199.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/6c904f17106751ffa8634c40ae662199.webp"
+        },
         {
           "id": "32432428-violent-night-2-2026",
           "kind": "movie",
@@ -523,14 +643,6 @@
           "year": 2024,
           "poster": "https://lookmovie2.to/images/p/w400/0b6cd7ae4d6b6cfe03a5df895f26f069.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/0b6cd7ae4d6b6cfe03a5df895f26f069.webp"
-        },
-        {
-          "id": "42588704-christmas-at-the-kringles-2026",
-          "kind": "movie",
-          "title": "Christmas at the Kringles",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
         },
         {
           "id": "16995302-the-man-with-the-bag-2026",
@@ -603,68 +715,148 @@
           "year": 2014,
           "poster": "https://lookmovie2.to/images/p/w400/63fe758d58daeb2322a0aec86bb6f745.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/63fe758d58daeb2322a0aec86bb6f745.webp"
-        },
-        {
-          "id": "35512499-7-dogs-2026",
-          "kind": "movie",
-          "title": "7 Dogs",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/fa7580ad0deae7277054628ee0c1cbdd.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/fa7580ad0deae7277054628ee0c1cbdd.webp"
-        },
-        {
-          "id": "1748197-setup-2011",
-          "kind": "movie",
-          "title": "Setup",
-          "year": 2011,
-          "poster": "https://lookmovie2.to/images/p/w400/54ce14dbfa7394bc53cde6ef009b80c7.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/54ce14dbfa7394bc53cde6ef009b80c7.webp"
-        },
-        {
-          "id": "42433040-twas-the-fight-before-christmas-2026",
-          "kind": "movie",
-          "title": "The Fight Before Christmas",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/0a53955de6bc56cbe5afc4701c9a947d.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/0a53955de6bc56cbe5afc4701c9a947d.webp"
-        },
-        {
-          "id": "11882032-pact-of-vengeance-2022",
-          "kind": "movie",
-          "title": "Pact of Vengeance",
-          "year": 2022,
-          "poster": "https://lookmovie2.to/images/p/w400/e5352c8c73ea4dbb1a0e7c97ebabfea5.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/e5352c8c73ea4dbb1a0e7c97ebabfea5.webp"
-        },
-        {
-          "id": "39308609-frosty-nights-santa-fights-2026",
-          "kind": "movie",
-          "title": "Frosty Nights, Santa Fights",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/9f03615c0d73a44e6d8878bab49c4279.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/9f03615c0d73a44e6d8878bab49c4279.webp"
-        },
-        {
-          "id": "1740476-butcher-boys-2013",
-          "kind": "movie",
-          "title": "Butcher Boys",
-          "year": 2013,
-          "poster": "https://lookmovie2.to/images/p/w400/4576b7e98373892eb7f57185711c68c1.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/4576b7e98373892eb7f57185711c68c1.webp"
-        },
-        {
-          "id": "0035664-bataan-1943",
-          "kind": "movie",
-          "title": "Bataan",
-          "year": 1943,
-          "poster": "https://lookmovie2.to/images/p/w400/fce24cf3819a9dde95a818f3c86cb495.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/fce24cf3819a9dde95a818f3c86cb495.webp"
         }
       ]
     },
     {
       "title": "Comedy",
       "items": [
+        {
+          "id": "0250223-asterix-obelix-mission-cleopatra-2002",
+          "kind": "movie",
+          "title": "Asterix & Obelix: Mission Cleopatra",
+          "year": 2002,
+          "poster": "https://lookmovie2.to/images/p/w400/23ba3b7a961ed2ce8b4f108a38a6f5e0.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/23ba3b7a961ed2ce8b4f108a38a6f5e0.webp"
+        },
+        {
+          "id": "34382912-the-gallerist-2026",
+          "kind": "movie",
+          "title": "The Gallerist",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/6fee41189e84e2ae53a586cfb6a935a0.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/6fee41189e84e2ae53a586cfb6a935a0.webp"
+        },
+        {
+          "id": "42588704-christmas-at-the-kringles-2026",
+          "kind": "movie",
+          "title": "Christmas at the Kringles",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
+        },
+        {
+          "id": "1226229-get-him-to-the-greek-2010",
+          "kind": "movie",
+          "title": "Get Him to the Greek",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/cd9a97dfb88b68dc811c6c8cefff589e.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/cd9a97dfb88b68dc811c6c8cefff589e.webp"
+        },
+        {
+          "id": "0200245-christmas-vacation-2000-1999",
+          "kind": "movie",
+          "title": "Christmas Vacation 2000",
+          "year": 1999,
+          "poster": "https://lookmovie2.to/images/p/w400/a43ca08d2a543f77299a8debab1dedce.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/a43ca08d2a543f77299a8debab1dedce.webp"
+        },
+        {
+          "id": "2392326-le-week-end-2013",
+          "kind": "movie",
+          "title": "Le Week-End",
+          "year": 2013,
+          "poster": "https://lookmovie2.to/images/p/w400/92100ed0bc96f1754331b4b21102adb7.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/92100ed0bc96f1754331b4b21102adb7.webp"
+        },
+        {
+          "id": "0874306-natale-a-new-york-2006",
+          "kind": "movie",
+          "title": "Natale a New York",
+          "year": 2006,
+          "poster": "https://lookmovie2.to/images/p/w400/bfbcc33dde705ae6ab47c80e3da42192.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/bfbcc33dde705ae6ab47c80e3da42192.webp"
+        },
+        {
+          "id": "1065329-natale-in-crociera-2007",
+          "kind": "movie",
+          "title": "Natale in crociera",
+          "year": 2007,
+          "poster": "https://lookmovie2.to/images/p/w400/56c3bc299ea81931cc4606fdc382ade9.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/56c3bc299ea81931cc4606fdc382ade9.webp"
+        },
+        {
+          "id": "1612750-a-natale-mi-sposo-2010",
+          "kind": "movie",
+          "title": "A Natale mi sposo",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/25c5ec5640b227e4931f4dba2c90b511.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/25c5ec5640b227e4931f4dba2c90b511.webp"
+        },
+        {
+          "id": "1597522-asterix-obelix-god-save-britannia-2012",
+          "kind": "movie",
+          "title": "Asterix & Obelix: God Save Britannia",
+          "year": 2012,
+          "poster": "https://lookmovie2.to/images/p/w400/56052386ccafdc47bad918cd96498d3f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/56052386ccafdc47bad918cd96498d3f.webp"
+        },
+        {
+          "id": "4460786-ak-olsun-2015",
+          "kind": "movie",
+          "title": "Aşk Olsun",
+          "year": 2015,
+          "poster": "https://lookmovie2.to/images/p/w400/15d70e6870166bcd3ac4dc2b01a74ede.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/15d70e6870166bcd3ac4dc2b01a74ede.webp"
+        },
+        {
+          "id": "2448374-the-wizards-return-alex-vs-alex-2013",
+          "kind": "movie",
+          "title": "The Wizards Return: Alex vs. Alex",
+          "year": 2013,
+          "poster": "https://lookmovie2.to/images/p/w400/8a5df9e81899e89d025fef86c6b353da.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/8a5df9e81899e89d025fef86c6b353da.webp"
+        },
+        {
+          "id": "5902138-christmas-list-2016",
+          "kind": "movie",
+          "title": "Christmas List",
+          "year": 2016,
+          "poster": "https://lookmovie2.to/images/p/w400/471ecf5c35631a1f5393574c457a8af6.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/471ecf5c35631a1f5393574c457a8af6.webp"
+        },
+        {
+          "id": "31014730-neuilly-poissy-2024",
+          "kind": "movie",
+          "title": "Neuilly-Poissy",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/eea0c86f9e76ea048beff263bd23db7b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/eea0c86f9e76ea048beff263bd23db7b.webp"
+        },
+        {
+          "id": "31972828-christmas-in-chicago-2024",
+          "kind": "movie",
+          "title": "Christmas in Chicago",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/aef16befb4774e7c85315838b3b40788.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/aef16befb4774e7c85315838b3b40788.webp"
+        },
+        {
+          "id": "43714255-saving-cherry-2026",
+          "kind": "movie",
+          "title": "Saving Cherry",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/95c7bcdf9677b3a5eafec4b463c4b722.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/95c7bcdf9677b3a5eafec4b463c4b722.webp"
+        },
+        {
+          "id": "26923383-decorado-2025",
+          "kind": "movie",
+          "title": "Decorado",
+          "year": 2025,
+          "poster": "https://lookmovie2.to/images/p/w400/6729e843b956dcaeab0181bbeca95be9.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/6729e843b956dcaeab0181bbeca95be9.webp"
+        },
         {
           "id": "21846706-all-that-sex-2023",
           "kind": "movie",
@@ -688,94 +880,19 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/e34952933a5de890534396849f985062.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/e34952933a5de890534396849f985062.webp"
-        },
+        }
+      ]
+    },
+    {
+      "title": "Horror",
+      "items": [
         {
-          "id": "37547209-healing-andy-2025",
+          "id": "0219653-dracula-2000-2000",
           "kind": "movie",
-          "title": "Healing Andy",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/69025a1a48ac2eebae9d95ca8070992a.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/69025a1a48ac2eebae9d95ca8070992a.webp"
-        },
-        {
-          "id": "35145277-the-world-according-to-kaleb-on-tour-2024",
-          "kind": "movie",
-          "title": "The World According to Kaleb - On Tour",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/0de15c2d73c62fe1251889bd1ad242ba.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/0de15c2d73c62fe1251889bd1ad242ba.webp"
-        },
-        {
-          "id": "32432428-violent-night-2-2026",
-          "kind": "movie",
-          "title": "Violent Night 2",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/68764d11064a7e6ac02ebf6d49694a9b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/68764d11064a7e6ac02ebf6d49694a9b.webp"
-        },
-        {
-          "id": "2049403-beetlejuice-beetlejuice-2024",
-          "kind": "movie",
-          "title": "Beetlejuice Beetlejuice",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/7c3cf0ab01e9906a0cf04685a80e3ef3.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7c3cf0ab01e9906a0cf04685a80e3ef3.webp"
-        },
-        {
-          "id": "0072351-uptown-saturday-night-1974",
-          "kind": "movie",
-          "title": "Uptown Saturday Night",
-          "year": 1974,
-          "poster": "https://lookmovie2.to/images/p/w400/7a41a6b6badb1162b40d2ba6eaeb232c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7a41a6b6badb1162b40d2ba6eaeb232c.webp"
-        },
-        {
-          "id": "0073282-lets-do-it-again-1975",
-          "kind": "movie",
-          "title": "Let's Do It Again",
-          "year": 1975,
-          "poster": "https://lookmovie2.to/images/p/w400/b3ed7550c05dfb266221653d4436d8f9.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/b3ed7550c05dfb266221653d4436d8f9.webp"
-        },
-        {
-          "id": "48503221-diary-of-a-wimpy-kid-christmas-the-getaway-2026",
-          "kind": "movie",
-          "title": "Diary of a Wimpy Kid Christmas: The Getaway",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/5937e0665cc905f772217e508bc27e0b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/5937e0665cc905f772217e508bc27e0b.webp"
-        },
-        {
-          "id": "1421373-louis-ck-hilarious-2010",
-          "kind": "movie",
-          "title": "Louis C.K.: Hilarious",
-          "year": 2010,
-          "poster": "https://lookmovie2.to/images/p/w400/6c501f3f8411907e2514c007bd82a639.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/6c501f3f8411907e2514c007bd82a639.webp"
-        },
-        {
-          "id": "14948432-red-one-2024",
-          "kind": "movie",
-          "title": "Red One",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/0b6cd7ae4d6b6cfe03a5df895f26f069.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/0b6cd7ae4d6b6cfe03a5df895f26f069.webp"
-        },
-        {
-          "id": "45584335-sam-morril-incorrect-2026",
-          "kind": "movie",
-          "title": "Sam Morril: Incorrect",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/c3d2401262edae6f032618938f7ef94f.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/c3d2401262edae6f032618938f7ef94f.webp"
-        },
-        {
-          "id": "39219651-the-12-dates-of-christmas-2026",
-          "kind": "movie",
-          "title": "The 12 Dates of Christmas",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/4363c9d642e191a97c940fa544aee8da.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/4363c9d642e191a97c940fa544aee8da.webp"
+          "title": "Dracula 2000",
+          "year": 2000,
+          "poster": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/75cb71693e4b27d45b58ceeca189e37b.webp"
         },
         {
           "id": "42588704-christmas-at-the-kringles-2026",
@@ -786,50 +903,45 @@
           "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
         },
         {
-          "id": "34691287-in-a-holidaze-2026",
+          "id": "21220878-black-gold-2024",
           "kind": "movie",
-          "title": "In a Holidaze",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/483ba666e1321d60eb73d141b3363945.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/483ba666e1321d60eb73d141b3363945.webp"
+          "title": "Black Gold",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/b6f20200f26ee7261cd0a91a90beb403.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/b6f20200f26ee7261cd0a91a90beb403.webp"
         },
         {
-          "id": "32116651-semolina-pilchard-2026",
+          "id": "0872230-my-soul-to-take-2010",
           "kind": "movie",
-          "title": "Semolina Pilchard",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/20ae639fb957a5b1741d3e76eca25778.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/20ae639fb957a5b1741d3e76eca25778.webp"
+          "title": "My Soul to Take",
+          "year": 2010,
+          "poster": "https://lookmovie2.to/images/p/w400/95ca69bd716e58144002da4579c5420a.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/95ca69bd716e58144002da4579c5420a.webp"
         },
         {
-          "id": "16995302-the-man-with-the-bag-2026",
+          "id": "10675136-hell-house-llc-iii-lake-of-fire-2019",
           "kind": "movie",
-          "title": "The Man with the Bag",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/c3c2698f420c5680c6e0314dd124977c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/c3c2698f420c5680c6e0314dd124977c.webp"
+          "title": "Hell House LLC III: Lake of Fire",
+          "year": 2019,
+          "poster": "https://lookmovie2.to/images/p/w400/55f65e1f2bc231eaeae328bd6519bb72.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/55f65e1f2bc231eaeae328bd6519bb72.webp"
         },
         {
-          "id": "4843762-waterboys-2016",
+          "id": "7302296-lonely-hearts-2019",
           "kind": "movie",
-          "title": "Waterboys",
-          "year": 2016,
-          "poster": "https://lookmovie2.to/images/p/w400/ca27b810ce97918bd57c4dae5f9980f1.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/ca27b810ce97918bd57c4dae5f9980f1.webp"
+          "title": "Lonely Hearts",
+          "year": 2019,
+          "poster": "https://lookmovie2.to/images/p/w400/977f6e5b95485354ac99c529e540f52a.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/977f6e5b95485354ac99c529e540f52a.webp"
         },
         {
-          "id": "0055535-tototruffa-62-1961",
+          "id": "0274024-quiet-kill-2004",
           "kind": "movie",
-          "title": "Totòtruffa '62",
-          "year": 1961,
-          "poster": "https://lookmovie2.to/images/p/w400/eb2b43bcfeb49fa23447f8feb431e346.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/eb2b43bcfeb49fa23447f8feb431e346.webp"
-        }
-      ]
-    },
-    {
-      "title": "Horror",
-      "items": [
+          "title": "Quiet Kill",
+          "year": 2004,
+          "poster": "https://lookmovie2.to/images/p/w400/202c8f2e7c6fc47b789fa36ef621c1b5.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/202c8f2e7c6fc47b789fa36ef621c1b5.webp"
+        },
         {
           "id": "37547209-healing-andy-2025",
           "kind": "movie",
@@ -877,14 +989,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/e6974e5f6fa573d41dd1b038c24b3c46.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/e6974e5f6fa573d41dd1b038c24b3c46.webp"
-        },
-        {
-          "id": "42588704-christmas-at-the-kringles-2026",
-          "kind": "movie",
-          "title": "Christmas at the Kringles",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
         },
         {
           "id": "27808561-the-designer-2026",
@@ -941,60 +1045,44 @@
           "year": 1981,
           "poster": "https://lookmovie2.to/images/p/w400/1ed2775c3de84ed0ff35cf70ff7f6d2b.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/1ed2775c3de84ed0ff35cf70ff7f6d2b.webp"
-        },
-        {
-          "id": "8639168-crawlers-2025",
-          "kind": "movie",
-          "title": "Crawlers",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/0a4cfe6696fc85ab8be5ca8487cc49bf.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/0a4cfe6696fc85ab8be5ca8487cc49bf.webp"
-        },
-        {
-          "id": "39386269-unholy-night-2026",
-          "kind": "movie",
-          "title": "Unholy Night",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/598c52f3547fb7a8f9a45c5435552b65.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/598c52f3547fb7a8f9a45c5435552b65.webp"
-        },
-        {
-          "id": "49692210-somethings-wrong-with-sarah-2026",
-          "kind": "movie",
-          "title": "Something's Wrong with Sarah",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/eaa7ba49c5e176489335579ceae5a5a9.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/eaa7ba49c5e176489335579ceae5a5a9.webp"
-        },
-        {
-          "id": "38624993-the-cunning-2026",
-          "kind": "movie",
-          "title": "The Cunning",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/a2304d7c191037d58b0207aaf39be9dd.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/a2304d7c191037d58b0207aaf39be9dd.webp"
-        },
-        {
-          "id": "42299695-the-wicked-hour-2026",
-          "kind": "movie",
-          "title": "The Wicked Hour",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/5aebe4ac83923ef9d5f5e0b4eacbf16d.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/5aebe4ac83923ef9d5f5e0b4eacbf16d.webp"
-        },
-        {
-          "id": "37660515-barrio-triste-2026",
-          "kind": "movie",
-          "title": "Barrio Triste",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/eec20ac671a36c45bd1b1665d430c948.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/eec20ac671a36c45bd1b1665d430c948.webp"
         }
       ]
     },
     {
       "title": "Sci-Fi",
       "items": [
+        {
+          "id": "1056437-the-sky-crawlers-2008",
+          "kind": "movie",
+          "title": "The Sky Crawlers",
+          "year": 2008,
+          "poster": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/d5c904a4eeff3514333e56e13a85acbd.webp"
+        },
+        {
+          "id": "0368667-interstella-5555-the-5tory-of-the-5ecret-5tar-5ystem-2003",
+          "kind": "movie",
+          "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+          "year": 2003,
+          "poster": "https://lookmovie2.to/images/p/w400/177dc1679d40bfda42b011377372d40f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/177dc1679d40bfda42b011377372d40f.webp"
+        },
+        {
+          "id": "4397342-cities-of-last-things-2018",
+          "kind": "movie",
+          "title": "Cities of Last Things",
+          "year": 2018,
+          "poster": "https://lookmovie2.to/images/p/w400/55767bdf3f4c5dbd28bf42c074be6efc.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/55767bdf3f4c5dbd28bf42c074be6efc.webp"
+        },
+        {
+          "id": "9362930-blue-beetle-2023",
+          "kind": "movie",
+          "title": "Blue Beetle",
+          "year": 2023,
+          "poster": "https://lookmovie2.to/images/p/w400/f6e5365d1eabd7e01539859da2613cbc.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/f6e5365d1eabd7e01539859da2613cbc.webp"
+        },
         {
           "id": "37660515-barrio-triste-2026",
           "kind": "movie",
@@ -1122,44 +1210,60 @@
           "year": 2017,
           "poster": "https://lookmovie2.to/images/p/w400/468835482a47aa7149427d684faceb61.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/468835482a47aa7149427d684faceb61.webp"
-        },
-        {
-          "id": "30971158-alien-hunt-2024",
-          "kind": "movie",
-          "title": "Alien Hunt",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/e4dadc3451b13989f18233c02fd2200b.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/e4dadc3451b13989f18233c02fd2200b.webp"
-        },
-        {
-          "id": "22261722-nazi-supersoldier-2024",
-          "kind": "movie",
-          "title": "Nazi Supersoldier",
-          "year": 2024,
-          "poster": "https://lookmovie2.to/images/p/w400/ec0c36a629a5a4baad9ad68623c9a047.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/ec0c36a629a5a4baad9ad68623c9a047.webp"
-        },
-        {
-          "id": "35538033-resident-evil-2026",
-          "kind": "movie",
-          "title": "Resident Evil",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/7bdc5460c0255691d03001b986a718a2.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7bdc5460c0255691d03001b986a718a2.webp"
-        },
-        {
-          "id": "5034838-godzilla-vs-kong-2021",
-          "kind": "movie",
-          "title": "Godzilla vs. Kong",
-          "year": 2021,
-          "poster": "https://lookmovie2.to/images/p/w400/b84033c1eb752b3c4f60f18c7fc6ab34.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/b84033c1eb752b3c4f60f18c7fc6ab34.webp"
         }
       ]
     },
     {
       "title": "Drama",
       "items": [
+        {
+          "id": "28756872-all-the-love-our-hearts-carry-2026",
+          "kind": "show",
+          "title": "All the Love Our Hearts Carry",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/6162cc7a25562e2bf9307b47f2a1f8c6.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/6162cc7a25562e2bf9307b47f2a1f8c6.webp"
+        },
+        {
+          "id": "6151526-the-rainmaker-2025",
+          "kind": "show",
+          "title": "The Rainmaker",
+          "year": 2025,
+          "poster": "https://lookmovie2.to/images/p/w400/53b0350438abb597b7c01323bccbb2df.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/53b0350438abb597b7c01323bccbb2df.webp"
+        },
+        {
+          "id": "33745056-its-florida-man-2024",
+          "kind": "show",
+          "title": "It's Florida, Man.",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/3a3bcaab21ffaaa4b5da312718621d23.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/3a3bcaab21ffaaa4b5da312718621d23.webp"
+        },
+        {
+          "id": "32840498-good-partner-2024",
+          "kind": "show",
+          "title": "Good Partner",
+          "year": 2024,
+          "poster": "https://lookmovie2.to/images/p/w400/a2181588cf47dceed684914b293fa2d6.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/a2181588cf47dceed684914b293fa2d6.webp"
+        },
+        {
+          "id": "0069658-the-young-and-the-restless-1973",
+          "kind": "show",
+          "title": "The Young and the Restless",
+          "year": 1973,
+          "poster": "https://lookmovie2.to/images/p/w400/bd582f99ad2f9abfe8d74067beb541c5.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/bd582f99ad2f9abfe8d74067beb541c5.webp"
+        },
+        {
+          "id": "36596607-the-melody-of-love-2026",
+          "kind": "show",
+          "title": "The Melody of Love",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/973e3188ca00d5c1cc6e10404428226a.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/973e3188ca00d5c1cc6e10404428226a.webp"
+        },
         {
           "id": "39394153-firefly-wedding-2026",
           "kind": "show",
@@ -1271,60 +1375,20 @@
           "year": 1990,
           "poster": "https://lookmovie2.to/images/p/w400/8ad9fa0ba0a2781bee990758851e8003.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/8ad9fa0ba0a2781bee990758851e8003.webp"
-        },
-        {
-          "id": "0203259-law-order-special-victims-unit-1999",
-          "kind": "show",
-          "title": "Law & Order: Special Victims Unit",
-          "year": 1999,
-          "poster": "https://lookmovie2.to/images/p/w400/7c411d4512b98a4c66c93e2eb8b3fcef.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/7c411d4512b98a4c66c93e2eb8b3fcef.webp"
-        },
-        {
-          "id": "1996507-after-the-first-48-2008",
-          "kind": "show",
-          "title": "After the First 48",
-          "year": 2008,
-          "poster": "https://lookmovie2.to/images/p/w400/1cef249481c0434392848650ad1036d1.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/1cef249481c0434392848650ad1036d1.webp"
-        },
-        {
-          "id": "16358384-tulsa-king-2022",
-          "kind": "show",
-          "title": "Tulsa King",
-          "year": 2022,
-          "poster": "https://lookmovie2.to/images/p/w400/44ab71f253becd615675c8382ecc5e25.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/44ab71f253becd615675c8382ecc5e25.webp"
-        },
-        {
-          "id": "33043892-dexter-resurrection-2025",
-          "kind": "show",
-          "title": "Dexter: Resurrection",
-          "year": 2025,
-          "poster": "https://lookmovie2.to/images/p/w400/b145fcd5951720332524be398c7fea0f.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/b145fcd5951720332524be398c7fea0f.webp"
-        },
-        {
-          "id": "12324366-percy-jackson-and-the-olympians-2023",
-          "kind": "show",
-          "title": "Percy Jackson and the Olympians",
-          "year": 2023,
-          "poster": "https://lookmovie2.to/images/p/w400/780b87b78f1dc3a620d07cd529cf20f4.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/780b87b78f1dc3a620d07cd529cf20f4.webp"
-        },
-        {
-          "id": "11041332-yellowjackets-2021",
-          "kind": "show",
-          "title": "Yellowjackets",
-          "year": 2021,
-          "poster": "https://lookmovie2.to/images/p/w400/39b691368155a4fb841511d19197e430.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/39b691368155a4fb841511d19197e430.webp"
         }
       ]
     },
     {
       "title": "Crime",
       "items": [
+        {
+          "id": "6151526-the-rainmaker-2025",
+          "kind": "show",
+          "title": "The Rainmaker",
+          "year": 2025,
+          "poster": "https://lookmovie2.to/images/p/w400/53b0350438abb597b7c01323bccbb2df.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/53b0350438abb597b7c01323bccbb2df.webp"
+        },
         {
           "id": "47657141-the-perfect-lie-2026",
           "kind": "show",
@@ -1476,14 +1540,6 @@
           "year": 2021,
           "poster": "https://lookmovie2.to/images/p/w400/14b12fc5356e232be8c1dcf8b576919a.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/14b12fc5356e232be8c1dcf8b576919a.webp"
-        },
-        {
-          "id": "36235895-private-eyes-west-coast-2026",
-          "kind": "show",
-          "title": "Private Eyes West Coast",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/4192bae53cfc8583d7d98c485d476766.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/4192bae53cfc8583d7d98c485d476766.webp"
         }
       ]
     }

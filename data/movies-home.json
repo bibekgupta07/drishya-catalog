@@ -1,14 +1,6 @@
 {
   "hero": [
     {
-      "id": "13609648-sense-and-sensibility-2026",
-      "kind": "movie",
-      "title": "Sense and Sensibility",
-      "year": 2026,
-      "poster": "https://lookmovie2.to/images/p/w500/0c3cd17802036ca0ed1dc2d622d3948d.webp",
-      "backdrop": "https://lookmovie2.to/images/b/w1280/b61e352dc576957a1fe41f156f6f4a9d.webp"
-    },
-    {
       "id": "38773219-ebenezer-2026",
       "kind": "movie",
       "title": "Ebenezer",
@@ -63,20 +55,20 @@
       "year": 2026,
       "poster": "https://lookmovie2.to/images/p/w500/7bdc5460c0255691d03001b986a718a2.webp",
       "backdrop": "https://lookmovie2.to/images/b/w1280/14d3f7aceed64571456e81eb7903bf02.webp"
+    },
+    {
+      "id": "17055444-hershey-2026",
+      "kind": "movie",
+      "title": "Hershey",
+      "year": 2026,
+      "poster": "https://lookmovie2.to/images/p/w500/98539e601595d4c7a745bd92fd80bd76.webp",
+      "backdrop": "https://lookmovie2.to/images/b/w1280/b66bb652eb05a818174fe4fcad9e53cc.webp"
     }
   ],
   "rows": [
     {
       "title": "Trending Now",
       "items": [
-        {
-          "id": "17055444-hershey-2026",
-          "kind": "movie",
-          "title": "Hershey",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/98539e601595d4c7a745bd92fd80bd76.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/b66bb652eb05a818174fe4fcad9e53cc.webp"
-        },
         {
           "id": "38807532-batman-knightfall-part-2-knightquest-2026",
           "kind": "movie",
@@ -182,14 +174,6 @@
           "backdrop": "https://lookmovie2.to/images/b/w1280/d0e5cd3d0bc6bb8e8a5004c736b3fe82.webp"
         },
         {
-          "id": "10098420-drummer-boy-2026",
-          "kind": "movie",
-          "title": "Drummer Boy",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/21a35bf71e6111294bafd318b6a77671.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/7995ed999a5d806ac99c786bed136d9e.webp"
-        },
-        {
           "id": "29611136-wicker-2026",
           "kind": "movie",
           "title": "Wicker",
@@ -228,6 +212,22 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w500/68764d11064a7e6ac02ebf6d49694a9b.webp",
           "backdrop": "https://lookmovie2.to/images/b/w1280/965daa0950ab4748b521c425cd2ad9c1.webp"
+        },
+        {
+          "id": "35511966-la-bola-negra-2026",
+          "kind": "movie",
+          "title": "LA BOLA NEGRA",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/0585ee156059cd755156636da71c2503.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/8634fa399301dd037c602850cd10b65a.webp"
+        },
+        {
+          "id": "39219651-the-12-dates-of-christmas-2026",
+          "kind": "movie",
+          "title": "The 12 Dates of Christmas",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/4363c9d642e191a97c940fa544aee8da.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/fcef64f981940b03c461d6cd5dbc03d7.webp"
         }
       ]
     },
@@ -241,6 +241,14 @@
           "year": 2027,
           "poster": "https://lookmovie2.to/images/p/w400/e55f32ca909110bc97eebe0daab9e273.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/e55f32ca909110bc97eebe0daab9e273.webp"
+        },
+        {
+          "id": "2321555-the-cat-in-the-hat-2026",
+          "kind": "movie",
+          "title": "The Cat in the Hat",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/29b7f83006085ca004cfc2a9bc4fa7b4.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/29b7f83006085ca004cfc2a9bc4fa7b4.webp"
         },
         {
           "id": "13609648-sense-and-sensibility-2026",
@@ -385,14 +393,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/ca9477f6f6950e7a85c4cfa58eec0df3.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/ca9477f6f6950e7a85c4cfa58eec0df3.webp"
-        },
-        {
-          "id": "32637236-after-the-silence-2026",
-          "kind": "movie",
-          "title": "After the Silence",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/540937155d92137028e934ba0f198eb9.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/540937155d92137028e934ba0f198eb9.webp"
         }
       ]
     },
@@ -414,6 +414,78 @@
           "year": null,
           "poster": "https://lookmovie2.to/images/p/w300/e0b83575ba6cf5b5a5b5626e8865afbc.webp",
           "backdrop": "https://lookmovie2.to/images/p/w300/e0b83575ba6cf5b5a5b5626e8865afbc.webp"
+        },
+        {
+          "id": "3330720-the-last-leg-2013",
+          "kind": "show",
+          "title": "Season 35, Episode 10",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/adea87a8936cd2f817d687fb8995c25f.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/adea87a8936cd2f817d687fb8995c25f.webp"
+        },
+        {
+          "id": "32125269-beyond-the-gates-2025",
+          "kind": "show",
+          "title": "Season 2, Episode 233",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/4544cd21fa054d5a9dc78a12356ce36e.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/4544cd21fa054d5a9dc78a12356ce36e.webp"
+        },
+        {
+          "id": "0069658-the-young-and-the-restless-1973",
+          "kind": "show",
+          "title": "Season 54, Episode 50",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/c809b90cf89493423bcd2a2be9e0e0ba.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/c809b90cf89493423bcd2a2be9e0e0ba.webp"
+        },
+        {
+          "id": "0092325-the-bold-and-the-beautiful-1987",
+          "kind": "show",
+          "title": "Season 40, Episode 72",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/b936e291bf3e2fb3e2ea9d97f74836b4.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/b936e291bf3e2fb3e2ea9d97f74836b4.webp"
+        },
+        {
+          "id": "16098700-fire-country-2022",
+          "kind": "show",
+          "title": "Season 5, Episode 8",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/08dc02d146ab5c8b1b8a8c6763c68998.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/08dc02d146ab5c8b1b8a8c6763c68998.webp"
+        },
+        {
+          "id": "21444192-the-promised-land-2024",
+          "kind": "show",
+          "title": "Season 2, Episode 3",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/6cfe5856b125dc60b1b71c58bfdb0c19.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/6cfe5856b125dc60b1b71c58bfdb0c19.webp"
+        },
+        {
+          "id": "33745056-its-florida-man-2024",
+          "kind": "show",
+          "title": "Season 3, Episode 3",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/3a3bcaab21ffaaa4b5da312718621d23.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/3a3bcaab21ffaaa4b5da312718621d23.webp"
+        },
+        {
+          "id": "35826715-boston-blue-2025",
+          "kind": "show",
+          "title": "Season 2, Episode 8",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/de3f208d906f5137b962926d5452d856.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/de3f208d906f5137b962926d5452d856.webp"
+        },
+        {
+          "id": "0058796-days-of-our-lives-1965",
+          "kind": "show",
+          "title": "Season 62, Episode 85",
+          "year": null,
+          "poster": "https://lookmovie2.to/images/p/w300/816e004046e048929114809c2a47fc8d.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w300/816e004046e048929114809c2a47fc8d.webp"
         },
         {
           "id": "32840498-good-partner-2024",
@@ -486,38 +558,6 @@
           "year": null,
           "poster": "https://lookmovie2.to/images/p/w300/17ec2aec8990f9f38d6637218532460a.webp",
           "backdrop": "https://lookmovie2.to/images/p/w300/17ec2aec8990f9f38d6637218532460a.webp"
-        },
-        {
-          "id": "43098190-raising-the-cannons-2026",
-          "kind": "show",
-          "title": "Season 1, Episode 8",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/481694ddc02cf245b170556a98d7c8e5.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/481694ddc02cf245b170556a98d7c8e5.webp"
-        },
-        {
-          "id": "35685457-tantara-2026",
-          "kind": "show",
-          "title": "Season 1, Episode 11",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/08f2025d7b13cb91676bc00b31663fe4.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/08f2025d7b13cb91676bc00b31663fe4.webp"
-        },
-        {
-          "id": "41054228-devils-crest-2026",
-          "kind": "show",
-          "title": "Season 1, Episode 8",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/01ae9a5ec48d352cdd122aac458842e4.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/01ae9a5ec48d352cdd122aac458842e4.webp"
-        },
-        {
-          "id": "0053494-coronation-street-1960",
-          "kind": "show",
-          "title": "Season 67, Episode 233",
-          "year": null,
-          "poster": "https://lookmovie2.to/images/p/w300/beeea3ada7a293794c364c4c725d8710.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w300/beeea3ada7a293794c364c4c725d8710.webp"
         }
       ]
     },
@@ -690,6 +730,14 @@
       "title": "Comedy",
       "items": [
         {
+          "id": "2321555-the-cat-in-the-hat-2026",
+          "kind": "movie",
+          "title": "The Cat in the Hat",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/29b7f83006085ca004cfc2a9bc4fa7b4.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/29b7f83006085ca004cfc2a9bc4fa7b4.webp"
+        },
+        {
           "id": "38773219-ebenezer-2026",
           "kind": "movie",
           "title": "Ebenezer",
@@ -840,14 +888,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/e98cfef225417d1ab1792c6d82cd42c2.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/e98cfef225417d1ab1792c6d82cd42c2.webp"
-        },
-        {
-          "id": "39385609-the-three-urns-2026",
-          "kind": "movie",
-          "title": "The Three Urns",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/430832b25187e3ca9c30c213b85eca9c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/430832b25187e3ca9c30c213b85eca9c.webp"
         }
       ]
     },
@@ -1350,6 +1390,14 @@
       "title": "Crime",
       "items": [
         {
+          "id": "46664706-uk-forensic-breakthroughs-2026",
+          "kind": "show",
+          "title": "UK Forensic Breakthroughs",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/c39262874024414c3c20364ab561a233.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/c39262874024414c3c20364ab561a233.webp"
+        },
+        {
           "id": "38961437-silent-night-2026",
           "kind": "show",
           "title": "Silent Night",
@@ -1500,14 +1548,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/d88f4fe1f570c7017a54a796d2bed771.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/d88f4fe1f570c7017a54a796d2bed771.webp"
-        },
-        {
-          "id": "36329495-honey-2026",
-          "kind": "show",
-          "title": "Honey",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/b2ed04a272efe472e4b467709d58577c.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/b2ed04a272efe472e4b467709d58577c.webp"
         }
       ]
     }

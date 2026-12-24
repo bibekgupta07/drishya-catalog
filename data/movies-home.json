@@ -1,6 +1,14 @@
 {
   "hero": [
     {
+      "id": "28650488-the-super-mario-galaxy-movie-2026",
+      "kind": "movie",
+      "title": "The Super Mario Galaxy Movie",
+      "year": 2026,
+      "poster": "https://lookmovie2.to/images/p/w500/806a260634113912ad7f2ebf4c691034.webp",
+      "backdrop": "https://lookmovie2.to/images/b/w1280/2be2fe786735626fd713c28111f20cba.webp"
+    },
+    {
       "id": "31179962-jimmy-2026",
       "kind": "movie",
       "title": "Jimmy",
@@ -55,20 +63,20 @@
       "year": 2026,
       "poster": "https://lookmovie2.to/images/p/w500/29b7f83006085ca004cfc2a9bc4fa7b4.webp",
       "backdrop": "https://lookmovie2.to/images/b/w1280/e5430ac928542e1ba443d3f70832fa1c.webp"
-    },
-    {
-      "id": "37287335-obsession-2026",
-      "kind": "movie",
-      "title": "Obsession",
-      "year": 2026,
-      "poster": "https://lookmovie2.to/images/p/w500/b9d39b23b82534ab164a03f67397170b.webp",
-      "backdrop": "https://lookmovie2.to/images/b/w1280/7ca234e2042e06ac4cd44974fabe34d7.webp"
     }
   ],
   "rows": [
     {
       "title": "Trending Now",
       "items": [
+        {
+          "id": "37287335-obsession-2026",
+          "kind": "movie",
+          "title": "Obsession",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w500/b9d39b23b82534ab164a03f67397170b.webp",
+          "backdrop": "https://lookmovie2.to/images/b/w1280/7ca234e2042e06ac4cd44974fabe34d7.webp"
+        },
         {
           "id": "21357150-avengers-doomsday-2026",
           "kind": "movie",
@@ -220,14 +228,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w500/46e58172b01a1c2b256cc8ab3d6cb5b4.webp",
           "backdrop": "https://lookmovie2.to/images/b/w1280/7053a203c05a284544769793a8ffa3c1.webp"
-        },
-        {
-          "id": "31450459-digger-2026",
-          "kind": "movie",
-          "title": "Digger",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w500/4d94f82d7a785031e8d8905b7b9351e6.webp",
-          "backdrop": "https://lookmovie2.to/images/b/w1280/aedd9b4559198afdf753a0292c6d3fb9.webp"
         }
       ]
     },
@@ -241,6 +241,22 @@
           "year": 2027,
           "poster": "https://lookmovie2.to/images/p/w400/e55f32ca909110bc97eebe0daab9e273.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/e55f32ca909110bc97eebe0daab9e273.webp"
+        },
+        {
+          "id": "28650488-the-super-mario-galaxy-movie-2026",
+          "kind": "movie",
+          "title": "The Super Mario Galaxy Movie",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/806a260634113912ad7f2ebf4c691034.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/806a260634113912ad7f2ebf4c691034.webp"
+        },
+        {
+          "id": "17490712-mortal-kombat-ii-2026",
+          "kind": "movie",
+          "title": "Mortal Kombat II",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/1541d8427adf025908daef12e8d0b02b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/1541d8427adf025908daef12e8d0b02b.webp"
         },
         {
           "id": "39010856-the-nutcracker-wish-2026",
@@ -377,22 +393,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/9ac9911d4ab1ff02ae7a3eefea96b02d.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/9ac9911d4ab1ff02ae7a3eefea96b02d.webp"
-        },
-        {
-          "id": "31806773-udta-teer-2026",
-          "kind": "movie",
-          "title": "Udta Teer",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/eb3f3f199f13effe993bffde92c1e187.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/eb3f3f199f13effe993bffde92c1e187.webp"
-        },
-        {
-          "id": "53285330-the-new-guard-2026",
-          "kind": "movie",
-          "title": "The New Guard",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/76e69805ece56367183b30a1fed2e0eb.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/76e69805ece56367183b30a1fed2e0eb.webp"
         }
       ]
     },
@@ -516,6 +516,14 @@
     {
       "title": "Action",
       "items": [
+        {
+          "id": "17490712-mortal-kombat-ii-2026",
+          "kind": "movie",
+          "title": "Mortal Kombat II",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/1541d8427adf025908daef12e8d0b02b.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/1541d8427adf025908daef12e8d0b02b.webp"
+        },
         {
           "id": "31806773-udta-teer-2026",
           "kind": "movie",
@@ -667,20 +675,20 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/24bb484eedc4d1b26b120ffc0a73305a.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/24bb484eedc4d1b26b120ffc0a73305a.webp"
-        },
-        {
-          "id": "42588704-christmas-at-the-kringles-2026",
-          "kind": "movie",
-          "title": "Christmas at the Kringles",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/8939f68c6acbd84542ecb71df22022f2.webp"
         }
       ]
     },
     {
       "title": "Comedy",
       "items": [
+        {
+          "id": "28650488-the-super-mario-galaxy-movie-2026",
+          "kind": "movie",
+          "title": "The Super Mario Galaxy Movie",
+          "year": 2026,
+          "poster": "https://lookmovie2.to/images/p/w400/806a260634113912ad7f2ebf4c691034.webp",
+          "backdrop": "https://lookmovie2.to/images/p/w400/806a260634113912ad7f2ebf4c691034.webp"
+        },
         {
           "id": "36408401-the-further-mis-adventures-of-cliff-booth-2026",
           "kind": "movie",
@@ -832,14 +840,6 @@
           "year": 2026,
           "poster": "https://lookmovie2.to/images/p/w400/5bc99666486aaa36f5dc66d6dcbf6e8b.webp",
           "backdrop": "https://lookmovie2.to/images/p/w400/5bc99666486aaa36f5dc66d6dcbf6e8b.webp"
-        },
-        {
-          "id": "39379537-crappy-birthday-to-you-2026",
-          "kind": "movie",
-          "title": "Crappy Birthday to You",
-          "year": 2026,
-          "poster": "https://lookmovie2.to/images/p/w400/ca9477f6f6950e7a85c4cfa58eec0df3.webp",
-          "backdrop": "https://lookmovie2.to/images/p/w400/ca9477f6f6950e7a85c4cfa58eec0df3.webp"
         }
       ]
     },
